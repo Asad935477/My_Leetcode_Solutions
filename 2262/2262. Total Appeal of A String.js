@@ -3,4 +3,6 @@
  * @return {number}
  */
 
-var appealSum 
+var appealSum = function(s) {
+
+}
