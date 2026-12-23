@@ -13,7 +13,8 @@ var appealSum = function(s) {
             const ends = s.length - i;
             ans += starts * ends;
             last.set(c, i);
-
-
         }
+
+        return ans;
+
 }
