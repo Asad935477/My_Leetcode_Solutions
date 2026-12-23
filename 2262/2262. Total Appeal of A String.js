@@ -7,4 +7,9 @@ var appealSum = function(s) {
     const last = new Map();
     let ans = 0;
 
+
+        for (const [i, c] of [...s].entries()) {
+            const starts = i - (last.get(c) ?? -1);
+            const ends = s.length - i;
+        }
 }
