@@ -5,5 +5,6 @@
 
 var appealSum = function(s) {
     const last = new Map();
+    let ans = 0;
 
 }
