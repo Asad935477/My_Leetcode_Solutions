@@ -4,5 +4,5 @@
  */
 
 var bulbSwitch = function(n) {
-    return
+    return Math.trunc()
 }
