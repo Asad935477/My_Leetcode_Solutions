@@ -3,4 +3,6 @@
  * @return {number}
  */
 
-var bulbSwitch 
+var bulbSwitch = function(n) {
+
+}
