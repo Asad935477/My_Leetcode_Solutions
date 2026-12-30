@@ -1,0 +1,5 @@
+/**
+ * @param {string[]} arr
+ * @param {number} k
+ * @return {string}
+ */
