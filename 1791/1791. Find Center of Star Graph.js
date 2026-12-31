@@ -3,4 +3,6 @@
  * @return {number}
  */
 
-var findCenter
+var findCenter = function(edges) {
+
+};
