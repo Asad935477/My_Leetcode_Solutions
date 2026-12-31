@@ -4,5 +4,6 @@
  */
 
 var findCenter = function(edges) {
+    const [a, b] 
 
 };
